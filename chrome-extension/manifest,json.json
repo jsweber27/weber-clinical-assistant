@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Weber Clinical Assistant",
+  "description": "ECW Inspector and Heidi Importer",
+  "version": "0.1",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://*.ecwcloud.com/*"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.ecwcloud.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true
+    }
+  ]
+}
